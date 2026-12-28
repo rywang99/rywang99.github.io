@@ -2,50 +2,91 @@
 == Ruoyu Wang 王若愚
 
 ~~~
-{}{img_left}{img/profile.png}{alt text}{100}
-PhD, advised by [http://staff.ustc.edu.cn/~jundu/index.html Prof. Jun Du].\n
-National Engineering Research Center of Speech and Language Information Processing ([http://nercslip.ustc.edu.cn/main.htm NERC-SLIP])\n
-University of Science and Technology of China ([http://en.ustc.edu.cn/ USTC])\n
-HeFei, AnHui, China\n
+{}{img_left}{img/profile.png}{Ruoyu Wang}{100}
+Ph.D. student advised by [/http://staff.ustc.edu.cn/~jundu/index.html Prof. Jun Du]\n
+National Engineering Research Center of Speech and Language Information Processing ([/https://nercslip.ustc.edu.cn/main.htm NERC-SLIP])\n
+[/https://en.ustc.edu.cn/ University of Science and Technology of China] (USTC)\n
+Hefei, Anhui, China\n
 \n
-Email: wangruoyu@mail.ustc.edu.cn \n
-\[[https://github.com/brywang99 Github]\]\[[https://scholar.google.com/citations?hl=zh-CN&user=916yv3gAAAAJ Google Scholar]\]
-
+Email: [/mailto:wangruoyu@mail.ustc.edu.cn wangruoyu@mail.ustc.edu.cn]\n
+\[[/https://github.com/rywang99 GitHub]\] \[[/https://scholar.google.com/citations?hl=zh-CN&user=916yv3gAAAAJ Google Scholar]\]
 ~~~
+
+I work on multi-speaker speech recognition in real conversations. I use spatial cues and speaker diarization to track who speaks when, and target-speaker ASR to transcribe what each person says, even when speakers overlap.
 
 == Interests
 - Multi-Array, Multi-Channel, Audio-visual Speech Signal Processing
 - Speaker Diarization, Speech Separation, Far-field, Multi-talker Speech Recognition
+- Mid-Training and Post-Training Techniques for Large Audio and Speech Models
 - Generative AI, Sound Effects and Music Generation
-- SLM, LALM, Post-training Reinforcement Learning
+
+== Preprints
+- [/https://arxiv.org/abs/2611.16371 Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR]\n
+  *Ruoyu Wang*, Shutong Niu, Jun Du, Weixin Zhu, and Yannan Wang. /arXiv:2611.16371/, 2026.
+- [/https://arxiv.org/abs/2611.02709 Sequence-to-Sequence Refinement for EEND-VC Diarization with a Shared Encoder]\n
+  *Ruoyu Wang*, Jun Du, Weixin Zhu, and Yannan Wang. /arXiv:2611.02709/, 2026.
+
+== Selected Publications
+\* Equal contribution.
+
+=== First-Author and Co-First-Author Papers
+- [/https://www.isca-archive.org/interspeech_2026/niu26b_interspeech.html MCA-DCF-DS: An Adaptive Framework for Unified Diarization and Separation with Spatial Information]\n
+  Shutong Niu\*, *Ruo-Yu Wang*\*, Gao-Bin Yang, Ya Jiang, Tian Gao, Jia Pan, and Jun Du. /Interspeech 2026/, pp. 1396--1400. \[[/https://www.isca-archive.org/interspeech_2026/niu26b_interspeech.pdf PDF]\]
+- [/https://doi.org/10.1016/j.csl.2025.101863 Three-stage modular speaker diarization collaborating with front-end techniques in the CHiME-8 NOTSOFAR-1 challenge]\n
+  *Ruo-Yu Wang*, Jun Du, Shu-Tong Niu, Gao-Bin Yang, Tian Gao, Jia Pan, and Qing-Feng Liu. /Computer Speech & Language/, vol. 95, article 101863, Jan. 2026.
+- [/https://doi.org/10.1109/ICASSP49660.2025.10890545 Incorporating Spatial Cues in Modular Speaker Diarization for Multi-Channel Multi-Party Meetings]\n
+  *Ruoyu Wang*, Shutong Niu, Gaobin Yang, Jun Du, Shuangqing Qian, Tian Gao, and Jia Pan. /ICASSP 2025/, pp. 1--5. \[[/https://arxiv.org/abs/2409.16803 arXiv]\]
+- [/https://www.ijcai.org/proceedings/2025/1126 QA-MDT: Quality-aware Masked Diffusion Transformer for Enhanced Music Generation]\n
+  Chang Li\*, *Ruoyu Wang*\*, Lijuan Liu, Jun Du, et al. /IJCAI 2025/, pp. 10135--10143. \[[/https://www.ijcai.org/proceedings/2025/1126.pdf PDF]\]
+- [/https://doi.org/10.1109/ICASSP49357.2023.10096141 Quantum Transfer Learning Using the Large-Scale Unsupervised Pre-Trained Model WavLM-Large for Synthetic Speech Detection]\n
+  *Ruoyu Wang*, Jun Du, and Tian Gao. /ICASSP 2023/, pp. 1--5.
+- [/https://doi.org/10.1007/978-3-031-20233-9_62 Multi-branch Network with Circle Loss Using Voice Conversion and Channel Robust Data Augmentation for Synthetic Speech Detection]\n
+  *Ruoyu Wang*, Jun Du, and Chang Wang. /CCBR 2022/, pp. 613--620.
+
+=== Collaborative Papers
+- [/https://doi.org/10.1109/ICASSP55912.2026.11461587 Integrating Speaker Embeddings and LLM-Derived Semantic Representations for Streaming Speaker Diarization]\n
+  Tianyou Cheng, Changfeng Xi, Jia Pan, *Ruoyu Wang*, et al. /ICASSP 2026/, pp. 17437--17441.
+- [/https://doi.org/10.1109/ICASSP55912.2026.11463023 Spatially Aware Self-Supervised Models for Multi-Channel Neural Speaker Diarization]\n
+  Jiangyu Han, *Ruoyu Wang*, Yoshiki Masuyama, Marc Delcroix, Johan Rohdin, Jun Du, and Lukáš Burget. /ICASSP 2026/, pp. 17447--17451. \[[/https://arxiv.org/abs/2510.14551 arXiv]\]
+- [/https://doi.org/10.1109/ICASSP55912.2026.11463685 Hierarchical Contrastive Learning with Speech Language Model for Separating Similar Speakers]\n
+  Yi Han, Hang Chen, *Ruoyu Wang*, Jun Du, Shutong Niu, Jianqing Gao, and Sukui Xu. /ICASSP 2026/, pp. 20372--20376.
+- [/https://doi.org/10.1109/TASLPRO.2025.3600913 DCF-DS: Deep Cascade Fusion of Diarization and Separation for Speech Recognition Under Realistic Single-Channel Conditions]\n
+  Shu-Tong Niu, Jun Du, *Ruo-Yu Wang*, Gao-Bin Yang, Tian Gao, Jia Pan, and Yu Hu. /IEEE Transactions on Audio, Speech and Language Processing/, vol. 33, pp. 3638--3652, 2025. \[[/https://arxiv.org/abs/2411.06667 arXiv]\]
+- [/https://doi.org/10.1109/ICASSP48485.2024.10446661 Neural Speaker Diarization Using Memory-Aware Multi-Speaker Embedding with Sequence-to-Sequence Architecture]\n
+  Gaobin Yang, Maokui He, Shutong Niu, *Ruoyu Wang*, et al. /ICASSP 2024/, pp. 11626--11630.
+- [/https://doi.org/10.1109/ICASSP48485.2024.10446168 A Spatial Long-Term Iterative Mask Estimation Approach for Multi-Channel Speaker Diarization and Speech Recognition]\n
+  Feng Ma, Yanhui Tu, Maokui He, *Ruoyu Wang*, et al. /ICASSP 2024/, pp. 12331--12335.
+- [/https://doi.org/10.1109/CVPR52733.2024.02591 A Study of Dropout-Induced Modality Bias on Robustness to Missing Video Frames for Audio-Visual Speech Recognition]\n
+  Yusheng Dai, Hang Chen, Jun Du, *Ruoyu Wang*, Shihao Chen, Haotian Wang, and Chin-Hui Lee. /CVPR 2024/, pp. 27435--27445.
+- [/https://www.isca-archive.org/interspeech_2022/zhong22_interspeech.html External Text Based Data Augmentation for Low-Resource Speech Recognition in the Constrained Condition of OpenASR21 Challenge]\n
+  Guolong Zhong, Hongyu Song, *Ruoyu Wang*, Lei Sun, et al. /Interspeech 2022/, pp. 4860--4864.
+
+=== CHiME System Reports
+- [/https://www.isca-archive.org/chime_2026/jiang26_chime.html The USTC-NERCSLIP Systems for the CHiME-9 MCoRec Challenge]\n
+  Ya Jiang, *Ruoyu Wang*, Jingxuan Zhang, Jun Du, et al. /CHiME 2026/, pp. 1--5.
+- [/https://www.isca-archive.org/chime_2024/niu24_chime.html The USTC-NERCSLIP Systems for the CHiME-8 NOTSOFAR-1 Challenge]\n
+  Shutong Niu, *Ruoyu Wang*, Jun Du, Gaobin Yang, et al. /CHiME 2024/, pp. 31--36. \[[/https://github.com/rywang99/USTC-NERCSLIP_CHiME-8 Project]\]
+- [/https://www.isca-archive.org/chime_2023/wan23_chime.pdf The USTC-NERCSLIP Systems for the CHiME-7 DASR Challenge]\n
+  *Ruoyu Wang*, Maokui He, Jun Du, Hengshun Zhou, et al. /CHiME 2023/, pp. 13--18.
+
+More publications on [/https://scholar.google.com/citations?user=916yv3gAAAAJ&hl=en&pagesize=100 Google Scholar].
 
 == Awards and Honors
-- *1st* of [https://www.chimechallenge.org/challenges/chime9/task1/results CHiME-9 MCoRec], May. 2026.
-- *1st* of multi-channel & single-channel tracks in [https://www.chimechallenge.org/current/task2/results CHiME-8 NOTSOFAR], Aug. 2024.
-- *1st* of main & sub tracks in [https://www.chimechallenge.org/challenges/chime7/task1/results CHiME-7 DASR], Aug. 2023.
-- *1st* of [https://dcase.community/challenge2023/task-few-shot-bioacoustic-event-detection-results DCASE2023 Task5]: few-shot bioacoustic event detection challenge, June. 2023 
-- Outstanding intern of the year in [https://global.iflytek.com/ iFlytek] RDG Platform, Jan. 2022
-- *1st* of 15 constrained and 7 unconstrained tracks in low resource speech recognition challenge [https://www.nist.gov/itl/iad/mig/openasr21-challenge-results OpenASR21], Nov. 2021
-- *2nd* of synthetic speech detection challenge [https://www.asvspoof.org/ ASVspoof2021] LA task, Aug. 2021
-
-== Main Publications
-- Ya Jiang, *Ruoyu Wang*, Jingxuan Zhang, Jun Du, et al. "The USTC-NERCSLIP Systems for the CHiME-9 MCoRec Challenge." CHiME-9 Workshop, 2026. (1st Place Technical Report)
-- Yi Han, Hang Chen, *Ruoyu Wang*, Jun Du, et al. "Hierarchical Contrastive Learning with Speech Language Model for Separating Similar Speakers." ICASSP 2026.
-- Jiangyu Han, *Ruoyu Wang*, Yoshiki Masuyama, et al. "Spatially aware self-supervised models for multi-channel neural speaker diarization." ICASSP 2026.
-- *Ruoyu Wang*, Jun Du, Shu-Tong Niu, et al. "Three-stage modular speaker diarization collaborating with front-end techniques in the CHiME-8 NOTSOFAR-1 challenge." Computer Speech & Language, 2025.
-- *Ruoyu Wang*, Shutong Niu, et al. "Incorporating Spatial Cues in Modular Speaker Diarization for Multi-channel Multi-party Meetings." ICASSP 2025.
-- Shutong Niu, Jun Du, *Ruoyu Wang*, Gao-Bin Yang, et al. "DCF-DS: Deep cascade fusion of diarization and separation for speech recognition under realistic single-channel conditions." IEEE/ACM TASLP, 2025.
-- Chang Li\*, *Ruoyu Wang*\*, et al. "Quality-aware Masked Diffusion Transformer for Enhanced Music Generation." IJCAI 2025.
-- Shutong Niu, *Ruoyu Wang*, Jun Du, et al. "The ustc-nercslip systems for the chime-8 notsofar-1 challenge." CHiME-8 Workshop, 2024. (1st Place Technical Report)
-- *Ruoyu Wang*, Maokui He, Jun Du, et al. "The USTC-NERCSLIP Systems for the CHiME-7 DASR Challenge." CHiME-7 Workshop, 2023. (1st Place Technical Report)\n
-- *Ruoyu Wang*, Jun Du, and Tian Gao. "Quantum Transfer Learning Using the Large-Scale Unsupervised Pre-Trained Model Wavlm-Large for Synthetic Speech Detection." ICASSP 2023-2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP). IEEE, 2023.\n
-- *Ruoyu Wang*, Jun Du, and Chang Wang. "Multi-branch Network with Circle Loss Using Voice Conversion and Channel Robust Data Augmentation for Synthetic Speech Detection." Chinese Conference on Biometric Recognition. Cham: Springer Nature Switzerland, 2022.\n
-- Guolong Zhong, Hongyu Song, *Ruoyu Wang*, et al. "External Text Based Data Augmentation for Low-Resource Speech Recognition in the Constrained Condition of OpenASR21 Challenge." Proc. Interspeech 2022 (2022): 4860-4864.\n
+- *1st place* in [/https://www.chimechallenge.org/challenges/chime9/task1/results CHiME-9 MCoRec], May 2026.
+- *1st place* in both the single-channel and multi-channel tracks of [/https://www.chimechallenge.org/challenges/chime8/task2/results CHiME-8 NOTSOFAR-1], Aug. 2024.
+- *1st place* in both the main track and the acoustic robustness sub-track of [/https://www.chimechallenge.org/challenges/chime7/task1/results CHiME-7 DASR], Aug. 2023.
+- *1st place* in [/https://dcase.community/challenge2023/task-few-shot-bioacoustic-event-detection-results DCASE 2023 Task 5], Few-Shot Bioacoustic Event Detection, June 2023. \[[/https://dcase.community/documents/challenge2023/technical_reports/DCASE2023_Du_102_t5.pdf System report]\]
+- Outstanding Intern of the Year, [/https://www.iflytek.com/en/ iFLYTEK] RDG Platform, Jan. 2022.
+- *1st place* in 15 constrained and 7 unconstrained tracks of the [/https://www.nist.gov/itl/tted/mltg/openasr21-challenge-results OpenASR21] low-resource speech recognition challenge, Nov. 2021. \[[/https://www.nist.gov/system/files/documents/2022/03/27/OPENASR21_system_description_zxy.pdf System report]\]
+- *2nd place* in the logical access task of the [/https://www.asvspoof.org/ ASVspoof 2021] challenge, Aug. 2021.
 
 == Education
-- PhD in Information and Communication Engineering for Data Science, University of Science and Technology of China, Sept. 2021 - present
+- PhD in Information and Communication Engineering for Data Science, University of Science and Technology of China, Sept. 2021 - present (expected graduation in 2027)
 - B.S. in Mathematics, Department of Probability and Statistics, University of Science and Technology of China, Sept. 2017 - Jun. 2021
 
 == Experience
-- Research intern at [https://global.iflytek.com/ iFlytek], Dec. 2020 - present
-- Teaching Assistant of Mathematical Analysis(B) at [http://en.ustc.edu.cn/ USTC], 2019 Fall - 2023 Spring
+- *Intern*, Tencent Ethereal Audio Lab, July 2026 -- present.
+- *Research Intern*, [/https://www.iflytek.com/en/ iFLYTEK], Dec. 2020 -- late June 2026.
+- *Graduate Student Participant*, [/https://jsalt2025.fit.vut.cz/ Jelinek Summer Workshop on Speech and Language Technology (JSALT 2025)], June--Aug. 2025.\n
+  I spent two months at [/https://www.vut.cz/en/ Brno University of Technology] (BUT) in Brno, Czechia, working with the [/https://jsalt2025.fit.vut.cz/end-to-end EMMA team] on end-to-end multi-channel, multi-talker speech recognition.
+- *Teaching Assistant*, Mathematical Analysis (B), [/https://en.ustc.edu.cn/ USTC], Fall 2019 -- Spring 2023.
